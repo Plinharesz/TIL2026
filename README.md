@@ -247,4 +247,8 @@ The goal is to maintain consistency and reinforce knowledge.
 - [Aug 05] -
 ### September
 ### October
+### November
+### December
+
+
 ---
